@@ -19,7 +19,7 @@ class PhpHttpAT83 < Formula
   depends_on "curl"
   depends_on "icu4c@76"
   depends_on "openssl@3"
-  depends_on "php-raphf@8.3"
+  depends_on "smillerdev/tap/php-raphf@8.3"
   depends_on "php@8.3"
 
   on_linux do
