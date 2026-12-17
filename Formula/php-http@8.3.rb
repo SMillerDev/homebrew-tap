@@ -50,7 +50,7 @@ class PhpHttpAT83 < Formula
       --without-http-libidnkit-dir
       --without-http-libidnkit2-dir
       --with-libdir=#{HOMEBREW_PREFIX}/lib
-      --with-php-config=#{formula_opt_bin("php@8.3")/"php-config"}
+      --with-php-config=#{formula_opt_bin("php@8.3")}/php-config
       --with-http-zlib-dir=#{sdkpath}/usr
       --with-http-libcurl-dir=#{formula_opt_lib("curl")}
       --with-http-libicu-dir=#{sdkpath}/usr
@@ -60,7 +60,7 @@ class PhpHttpAT83 < Formula
     (lib/module_path).install "modules/http.so"
     (pkgetc/"ext-http.ini").write <<~EOS
       [pecl_http]
-      extension="#{opt_lib/module_path}/http.so"
+      extension="#{opt_lib}/#{module_path}/http.so"
     EOS
   end
 
