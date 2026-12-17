@@ -15,7 +15,7 @@ class Phpdraft < Formula
   deprecate! date: "2026-07-01", because: :repo_archived
 
   depends_on "php" => :test
-  depends_on "drafter"
+  depends_on "smillerdev/tap/drafter"
 
   def install
     bin.install "phpdraft-#{version}.phar" => "phpdraft"

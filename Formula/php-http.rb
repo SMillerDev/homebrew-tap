@@ -22,7 +22,7 @@ class PhpHttp < Formula
   depends_on "icu4c@76"
   depends_on "openssl@3"
   depends_on "php"
-  depends_on "php-raphf"
+  depends_on "smillerdev/tap/php-raphf"
 
   on_linux do
     depends_on "zlib-ng-compat"
