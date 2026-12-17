@@ -29,7 +29,7 @@ class PhpRaphf < Formula
     cd "raphf-#{version}"
     system Formula["php"].bin/"phpize"
     configure_args = %W[
-      --with-php-config=#{formula_opt_bin("php")/"php-config"}
+      --with-php-config=#{formula_opt_bin("php")}/php-config
     ]
     system "./configure", *configure_args
     system "make"
@@ -39,7 +39,7 @@ class PhpRaphf < Formula
     (lib/module_path).install "modules/raphf.so"
     (pkgetc/"ext-raphf.ini").write <<~EOS
       [raphf]
-      extension="#{opt_lib/module_path}/raphf.so"
+      extension="#{opt_lib}/#{module_path}/raphf.so"
     EOS
   end
 
