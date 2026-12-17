@@ -91,14 +91,14 @@ class PhpUopz < Formula
     cd "uopz-#{version}" unless build.head?
     system Formula["php"].bin/"phpize"
     configure_args = %W[
-      --with-php-config=#{formula_opt_bin("php")/"php-config"}
+      --with-php-config=#{formula_opt_bin("php")}/php-config
     ]
     system "./configure", *configure_args
     system "make"
     (lib/module_path).install "modules/uopz.so"
     (pkgetc/"ext-uopz.ini").write <<~EOS
       [uopz]
-      extension="#{opt_lib/module_path}/uopz.so"
+      extension="#{opt_lib}/#{module_path}/uopz.so"
     EOS
   end
 
