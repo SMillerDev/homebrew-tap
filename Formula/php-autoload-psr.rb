@@ -26,12 +26,12 @@ class PhpAutoloadPsr < Formula
 
   def install
     system Formula["php"].bin/"phpize"
-    system "./configure", "--with-php-config=#{formula_opt_bin("php")/"php-config"}"
+    system "./configure", "--with-php-config=#{formula_opt_bin("php")}/php-config"
     system "make"
     (lib/module_path).install "modules/autoload_psr.so"
     (pkgetc/"ext-autoload-psr.ini").write <<~EOS
       [autoload_psr]
-      extension="#{opt_lib/module_path}/autoload_psr.so"
+      extension="#{opt_lib}/#{module_path}/autoload_psr.so"
     EOS
   end
 
