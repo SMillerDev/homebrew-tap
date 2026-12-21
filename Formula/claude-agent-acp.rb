@@ -7,10 +7,9 @@ class ClaudeAgentAcp < Formula
   revision 1
 
   bottle do
-    root_url "https://github.com/SMillerDev/homebrew-tap/releases/download/claude-agent-acp-0.100.0"
-    sha256                               arm64_tahoe:  "a724022502c7a01b6c7cb94334c846e3c39aa0a08705d5bfa5d66c15fb634f03"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "ff655543c74f7532faa5a2d3645c3c1d60a42a1f308b6a95aaf2b375df4bbb16"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "44be2957169ed75c44595575dada5fbec5afcfad9d993384983467bbf6d54cf9"
+    root_url "https://github.com/SMillerDev/homebrew-tap/releases/download/claude-agent-acp-0.118.1_1"
+    sha256                               arm64_tahoe:  "71ab0504a669da46e10d46b742a8400df3984fd3dadb8c6bc7de976e8d2b708c"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "1942d5487f2f6b1c5d00c485ced88ecf71ee6668209cd50b64ccfc132fd239db"
   end
 
   depends_on "homebrew/core/node"
