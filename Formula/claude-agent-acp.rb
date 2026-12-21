@@ -4,6 +4,7 @@ class ClaudeAgentAcp < Formula
   url "https://registry.npmjs.org/@agentclientprotocol/claude-agent-acp/-/claude-agent-acp-0.118.1.tgz"
   sha256 "a10882f537929c6dd27214d4a6791ef3c5a7b663c3f4e1ac8c072780c44332f9"
   license "Apache-2.0"
+  revision 1
 
   bottle do
     root_url "https://github.com/SMillerDev/homebrew-tap/releases/download/claude-agent-acp-0.100.0"
