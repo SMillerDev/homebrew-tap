@@ -1,8 +1,8 @@
 class ClaudeAgentAcp < Formula
   desc "Use Claude Agent SDK from ACP-compatible clients"
   homepage "https://github.com/agentclientprotocol/claude-agent-acp"
-  url "https://registry.npmjs.org/@agentclientprotocol/claude-agent-acp/-/claude-agent-acp-0.119.0.tgz"
-  sha256 "06e3d0629fff813a8ea6e26acb09445fe27929afc503f5e1f5c87f690c266ee7"
+  url "https://registry.npmjs.org/@agentclientprotocol/claude-agent-acp/-/claude-agent-acp-0.119.2.tgz"
+  sha256 "98b288d44e8027b68342326e588cf50f1e64c971dd650b2f02bade8851a29cdb"
   license "Apache-2.0"
 
   bottle do
